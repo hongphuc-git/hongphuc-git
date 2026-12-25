@@ -1,47 +1,39 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Hongphuc Nguyen" src="./assets/header-dark.svg" width="100%" />
-</picture>
+[<img src="./assets/dashboard.svg" alt="Hongphuc Nguyen — Open Source Dashboard" width="100%" />](https://umilab.dev/)
 
-<p>
-  <a href="https://umilab.dev/"><img src="https://img.shields.io/badge/umilab.dev-d97706?style=flat-square&logo=googlechrome&logoColor=white" alt="umilab.dev" /></a>
-  <a href="https://orcid.org/0009-0000-5029-0809"><img src="https://img.shields.io/badge/ORCID-0009--0000--5029--0809-65a30d?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="mailto:23020636@vnu.edu.vn"><img src="https://img.shields.io/badge/23020636%40vnu.edu.vn-0284c7?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+![visitors](https://komarev.com/ghpvc/?username=hongphuc-git&label=Profile%20views&color=0e75b6&style=flat)
 
-Hi, I'm **Hongphuc Nguyen** (`hongphuc-git`). I work on machine learning for materials and inverse physics problems, protein function prediction, Vietnamese speech tooling, and Vue/TypeScript web apps.
+## 🚀 Introduction
 
-### Selected Work
+👋 Hi, I'm **Hongphuc Nguyen**, a developer and researcher exploring machine learning, scientific computing, and modern web applications.
 
-| Repository | Focus | Stack |
-| :--- | :--- | :--- |
-| [**AI_apply_for_SMA_Materials**](https://github.com/hongphuc-git/AI_apply_for_SMA_Materials) | Shape Memory Alloy parameter regression & tabular deep learning CLI | `Python` `PyTorch` `XGBoost` `Optuna` |
-| [**wavelab-rl-scm**](https://github.com/hongphuc-git/wavelab-rl-scm) | SAC reinforcement learning for inverse pipe characterization | `Python` `SB3` `Gymnasium` `SciPy` |
-| [**CAFA6**](https://github.com/hongphuc-git/CAFA6) | Protein Gene Ontology (MF/BP/CC) prediction notebooks | `Jupyter` `Python` |
-| [**giong-viet-studio**](https://github.com/hongphuc-git/giong-viet-studio) | Local Windows Vietnamese TTS app with VieNeu & ONNX Runtime | `Python` `Vue 3` `ONNX` `FFmpeg` |
-| [**vi-nho-thong-minh**](https://github.com/hongphuc-git/vi-nho-thong-minh) | Personal finance education web app for middle-school students | `Vue 3` `TypeScript` `Vite` `Tailwind` |
-| [**veydrop**](https://github.com/hongphuc-git/veydrop) | Chrome extension fork for MP3 playlist queues & folder saving | `JavaScript` `HTML` `CSS` |
+💡 My current interests include:
 
-### Languages & Tools
+- **Scientific Machine Learning** — Shape Memory Alloy (SMA) modeling, inverse elastic-wave characterization with RL, and bioinformatics (CAFA 6)
+- **Applied AI & Web Tools** — local Vietnamese TTS software, Vue/TypeScript web apps, and browser extensions
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-  <img alt="Language breakdown across public repositories" src="./assets/languages-dark.svg" width="100%" />
-</picture>
+🌍 Explore more at **[https://umilab.dev](https://umilab.dev)**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />
-  <img src="https://img.shields.io/badge/PyTorch-1f2937?style=flat-square&logo=pytorch&logoColor=fb7185" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/scikit--learn-1f2937?style=flat-square&logo=scikitlearn&logoColor=f59e0b" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/NumPy-1f2937?style=flat-square&logo=numpy&logoColor=38bdf8" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SciPy-1f2937?style=flat-square&logo=scipy&logoColor=60a5fa" alt="SciPy" />
-  <img src="https://img.shields.io/badge/ONNX-1f2937?style=flat-square&logo=onnx&logoColor=a78bfa" alt="ONNX" />
-  <img src="https://img.shields.io/badge/Vue%203-1f2937?style=flat-square&logo=vuedotjs&logoColor=41b883" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/Nuxt-1f2937?style=flat-square&logo=nuxtdotjs&logoColor=2dd4bf" alt="Nuxt" />
-  <img src="https://img.shields.io/badge/TypeScript-1f2937?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-1f2937?style=flat-square&logo=vite&logoColor=facc15" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind-1f2937?style=flat-square&logo=tailwindcss&logoColor=2dd4bf" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FFmpeg-1f2937?style=flat-square&logo=ffmpeg&logoColor=4ade80" alt="FFmpeg" />
-</p>
+🔬 ORCID: **[0009-0000-5029-0809](https://orcid.org/0009-0000-5029-0809)**
+
+📫 Reach out via **[23020636@vnu.edu.vn](mailto:23020636@vnu.edu.vn)**
+
+---
+
+## 🔧 Technologies & Tools
+
+![Python](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=6aa6f8)
+![TypeScript](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=6aa6f8)
+![JavaScript](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=6aa6f8)
+![PyTorch](https://img.shields.io/badge/AI-PyTorch-informational?style=flat&logo=pytorch&logoColor=white&color=6aa6f8)
+![scikit-learn](https://img.shields.io/badge/AI-scikit--learn-informational?style=flat&logo=scikitlearn&logoColor=white&color=6aa6f8)
+![XGBoost](https://img.shields.io/badge/AI-XGBoost-informational?style=flat&logo=python&logoColor=white&color=6aa6f8)
+![ONNX Runtime](https://img.shields.io/badge/AI-ONNX%20Runtime-informational?style=flat&logo=onnx&logoColor=white&color=6aa6f8)
+![NumPy](https://img.shields.io/badge/Data-NumPy-informational?style=flat&logo=numpy&logoColor=white&color=6aa6f8)
+![SciPy](https://img.shields.io/badge/Data-SciPy-informational?style=flat&logo=scipy&logoColor=white&color=6aa6f8)
+![Jupyter](https://img.shields.io/badge/Notebook-Jupyter-informational?style=flat&logo=jupyter&logoColor=white&color=6aa6f8)
+![Vue](https://img.shields.io/badge/Framework-Vue-informational?style=flat&logo=vuedotjs&logoColor=white&color=6aa6f8)
+![Nuxt](https://img.shields.io/badge/Framework-Nuxt-informational?style=flat&logo=nuxtdotjs&logoColor=white&color=6aa6f8)
+![Vite](https://img.shields.io/badge/Build-Vite-informational?style=flat&logo=vite&logoColor=white&color=6aa6f8)
+![Tailwind CSS](https://img.shields.io/badge/UI-Tailwind%20CSS-informational?style=flat&logo=tailwindcss&logoColor=white&color=6aa6f8)
+![FFmpeg](https://img.shields.io/badge/Media-FFmpeg-informational?style=flat&logo=ffmpeg&logoColor=white&color=6aa6f8)
+![Chrome Extensions](https://img.shields.io/badge/Browser-Chrome%20Extensions-informational?style=flat&logo=googlechrome&logoColor=white&color=6aa6f8)
