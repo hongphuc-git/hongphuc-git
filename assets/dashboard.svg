@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 840 474" width="840" height="474" role="img" aria-label="Hongphuc Nguyen Open Source Dashboard">
   <defs>
     <clipPath id="avatarClip">
-      <circle cx="68" cy="64" r="30"/>
+      <circle cx="68" cy="62" r="30"/>
     </clipPath>
     <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#388bfd"/>
@@ -10,54 +10,51 @@
     </linearGradient>
   </defs>
 
-  <!-- Outer container -->
   <rect x="0.75" y="0.75" width="838.5" height="472.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <rect x="1" y="1" width="838" height="3" rx="1.5" fill="url(#topLine)"/>
 
   <!-- Row 1 Left: Profile Mini-Card -->
   <rect x="20" y="20" width="352" height="152" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <circle cx="68" cy="64" r="32" fill="none" stroke="#388bfd" stroke-width="2"/>
-  <image x="38" y="34" width="60" height="60" href="data:image/jpeg;base64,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" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
+  <circle cx="68" cy="62" r="32" fill="none" stroke="#388bfd" stroke-width="2"/>
+  <image x="38" y="32" width="60" height="60" href="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAKAAoAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APXHlGNoGKqlmDc9KulRtyW5qu8YY8V03OexHgnkdKQRnqTVhImxxTlhYnpSuFiBUpkikVfWAYwaDahhnNK47GUy80hUkValg2k1XIINUmIaeKMihsCmDJNMCQDmlUc0+PGPmFSjb2oGRPlR0puQRUsj9hULdM96BBkAUgz1poNOB5xQA9V3t1qSa6tNOjD3M2wEE9CenXpUkUIZBXMeK7m3WAQzyJHFv2vIQWJHJ4Udeh9fzrOcrIaQ6+8f2SxSwRQSDcmRIXGNuOvGe56fyqex8YaM2jRwvNIJEyxXj5sc9SfcZxz+teVayYIJEW1YyK/zGQcZGDkHsOPbH65ZPdyJqLyzNkyBQxUDBzznGOP/ANdc3NK5rY96e4UrjHNMVxmss3Jjn2sRirPngDP8q7GjG5oxzFT6VMk4J5FZaXA71Is+elTYdzRZwOhqJpSKqGfIqB7grnvRYLluWXPWqbHJqGS4LPgHj1NSwfvGwoLEdxVWsK49YGcZxxVmG1JXheatRYC/d5xUiuq1LZViAx+Wv+r5FRMA6EhD9BVmW4BPSm7wVyg5NIZlNbyh8g8enpSvG6LnqPSotQ1Sy0+8SG6uCssmPlCkgAnAJPQc+taZ05WI+ckfWqU0KzMxWBf5uKnRAW45qxLYQx/MTk/WqUk/kuQvAp3vsTsXfN8iItIdqr1JryXx14ggvtQ2WkaIiK2S4yZDjk4/rXp8ki3VuY3ZgCQcqSDwc15l4j8J6g9w80MSMMs4C9XC7fbg/MeP9k+1Y1YSenQuLRw8Ut6935KAljhSM5B/CtdbdPtkX2hSsalC4C/MQAM9f4uB17g1Hp8UjaXdTu4CwNlvLViw3diMjjj9fpUd7I0wgMCuWmBIReecnpzx9D71hLmVrGiPbJ7WK6G+Nir9SM0yMFHVACff1otFKHDNyfepCFWXd5nIr0DnL32PMYO75u1R20RknMZkA29aT7Zlduc9qkt2iVmdUCseprPUrQttYLjKSE+1UZYHRiHXocZq39qUHg0rslyu1mI+lJNobSKKRo3DAEe9XLZBDEAmOtSiGEJgKKrbXRiEBx2ovcVrE0krqPWmOXlA2kg1H5xxzQsxLZFFgHOzxoC/zY61JHdooGBims7Ou3bxVaWNhyopoCvq1va3WraZcOq7llw2UBLAfMBk9ORWxNfKAcVy97cpHc2gkcIRJkhj0GMVplHYAg7s+lSoq7G27Ime4Mh4Y1CULHOakW2cLnFKIZCcAVadiSsUYNwcCn/NINjKGX0NTtaTZ6YpyRMhxiquhWOY8R+EbTUrDfZ2sUd9FyjBf9Z/st6/jXn+qWd79n06Zj+9YskIGOBubIxn5ecgD+XSvb02J8xxmvLPH1l5Wq7UKeVNIsqo5IUFshuR05z+dc9RdTWD6HfrCBxjinm3jYZ281aYBx/9aoGbH0ra5FiIWwJyoNShdo7/AI03fjvSeZj3oDYGU5yKejFTzUXmE0hY5pWC5cE5HepPtPFZ280okPelYLl1mV6IlQN8xwKqqxzStIc0Aa6yQxjHBpd9uTzyaxgGboTVmGCQjJHFFh3MHxLqMKanGkcVoxtyCTISd3fBx2/+vXXWV1b3NlDcosf7xQ3ynIB7jP1rg9VXz7iVoEfYxb5hwDw3I/76/Suj0BhLpixopUxsQykY6nP9ayi9WXLRG+zrgkgVUkuVQ/KoFIyso5qAsAeVzWiRDY17l2PBNIpkIqaPazcqK4nxL4w1DS5J7YWwtiHwkuMnb680SkoiSudDd6zYWLFbm5VWHVQCT+lct40u7DVNEhvbPMzQS+XvAxjIznP/AAH9a4W/utR1bUo4naViwDIzKRuGeu3Hfn8q6IRtbeCb+wMf70SB2bywu4g5Od3OMNwO/Ud6wlOUr9i0rM9OZJM0zyJCanJx0NAz61vckrG3f0pPIb0NWwHHQ0hdxwQKdwsV/KUDmkMYxwM1KQWPSneWx7UXFYq7QDytO2IKnMOeCaj2ADGeaLhYVYkY9cVI8cRUAE1GInIyMY+tSBG6YOaBjlhwoK9KbqMLNpUygyA4BGxsHg/UU2e6W0jV55BGpYKCR3PFZ9zr8OJIfLlYkYBygB9+WqZPQa3OZmhiSdI5HkDzEiMFx83Hbn0rb8N2zW+th0VceQ6vlhnqvp74rG+zu7ae2wH7IuCA4OflA9fatSx1GTT55ZvsUjly2MnGM478+lYR3NGdixLHkCmG3BOSygVl2Gtx3rqjxPC7ZwG+6SOwPftWkNx71un2M2Q3ksen2rTOwOP4fWuE8WeKLG9tEhEW4xsGKsAQGxz7d/Q/rXU+ILWyaxaa7uWg2kMGXk5B4wPXOPyFeD6jIFvZGQuIzkruOO/Qisak2tLjSRo3mvXCvbsXVmC7Q3lgfLyMLgYA9gPzq22rST6cbZ5st5ucFgcDkY/n+fvWHDfwzaeUllP2iGdJYVXI46Nh/wCHt+Q9K17J9Q8SaxFAsEjIzEJI/OGIGAzeg/x4rOSbVij1MeJIYbj7Ncq3mDGWXocnA47Vr208d3As9vIskbdGU155ft5moT9cAYxtx0Abp1P/ANetW0muLbTVEe8LkAMr55wueOldCk0hcp2g685pT+f41yi6/dWl08Tqsse7aCx5HA/qa0B4ltDEr+TLk5yoGehxVJpktNGwx9M0ws3vVcajAXHzFVJ272xtzjpnPFXAm4ZyMGmIiLOO1JvJGDip/IJHWmiHLYA5piGr0681KrNTlhGcEYNPVVBGPxpXGYet+S1xC0szDlUAXBwxOP61xlxaTr4iklS9uigkXZEDlD0GMYIxXYa/przXkUtsUVnKCQMinK55PIPOKyF0nURqIHmwfZvM6eWu7bx/s9ev6VzSerNVsRyXcokk3wPnJ4WHcBwOhC8//XrL1mxh1K4hNw10jIo2iFfk7nntn1/Cte50nVRJJ5FzaImW2bl5A+fGfl/3PyNPvtMv/Nb7NewxJsGA5/i2tz06Z2n8DSuMuQS2P9oBGmdFjKv5hk+U5PQc9sDP4V1qoGjDq2QRkY9K4+bTJfMufLnYr9mzHGHO7fzz9OlP8Watf6I1h9k1CGJSAjRMgbcQOme3+ene4SsmRJXMf4jW+p+dbM05/s52xtReVPHXkZrzfVi80j7pFKg4U7dp+pH0rstS8Y3GsxLaahbQyRod5CqVZSO/X9K4/U7FpZLi5igkktQ4w+1gAW6D6/jWMveldAjFtgXuCiuoJ6k8AiujsLp7ZV+zmNGUYDB23Dr0xj9K5o+XCS5jkQ7sAr29uefSrEcN1HNFJcRNFG2QjTKVU4GeDjrTlFvYZ6VMVnmmeBg6yNgFTgHHy9epPIrXMWDHE0DqXmHzDjIyR07DAFc5B4ltrRWe304s+7crZwVzgkYx6irkfi6yvVDxwbGhICFiSqY5ycdeB0qvaIdjUns2IaYMqF5JEj3YwGJIz7nIqaXTZJbk7ImAjH+rVcck8+lZ6+M9PXSLWOO3824iyzKycK+c8fjXM3Xja/luCxmKktzgYwf8n9KfP2Edxd6VcrpZt4IndvNJBJAOMLg9frS2g1LTLeRvKkDO+MhgcL/kk/hXH2Xi+XaftEiTZ5UKefx9K7CCGS6thNDtdXClOFyQScnn2BqlMOUmGrX7zIV3CORFz17nB79ahuppH1BY5rnG1Sdrn1zjk9uD3p4066MZ3BQdowNqdeM9vrUOu2Nvca25v4Hms44FCwxg/M7E5LYIzgAY+ppSnoVCDbsja0jXRdSrFcyKTLlVKcc//qrP1SPUrKSTyWlnUOqqvmvnBIGevbOfwrmNLsTZeIV/sx50spFZzFMxxE4IAZTyRwTXbSLPPpKN5/kSmVcySnOQH5HPqBgfUUc10Dg4uxiu2pTadb3MlmGd2T927OWTJ6nnt1qFVvmlRv7OhDNOyF/nyABnfnPQ4A/KuiLAWdvE8yeYuxnYHhvXFRLnfEVuIgqyszgnOVII2j8cflSuh2ZzUk+r4Y/2Ip98vz19/wDOatyDVBJKosYn2TJErfvPnU9WHzdBk/ka2TG7KcX0eccDPTr7e4/Knysd07JdxKDKrpz91R97+v50XQrMyEg1CaC6EsEKsjlEUl/3gwMEfN7n8q88F3M128ZiMbxNllZC+PQMDz+Ge1ep3+jNqEFxLbzKt4GzBJu+56A+lec3HiS/+xyabdQb2aQK8q/K25e5yMnt+VZyEzM1DVJUtkS2Xy0IJkYLjcxPPHT/ACKaup7bKS0W4Z4JHG7e2F45z7n86y9QBnbB3qRz8/GR/KpLSDy7ZDcGF42YEL+Hf/PapVtxEP2e1aXzl3tDjJUkckfTt0r0S28UaT/wi8Gm3dhHcSWrqYUbBUYUjr3PJ7n8K88kvBF5pUovzbQFIz0+lQpfnzN5UN26Zz7H1q02hGrPfhZiY526Z9ePSqbz2qJmATLKwG4luO34+tbU/h13aWRDGFYdN3Ptn0+v8qhk8M3P2OArCnnZXf8ANzgc9CP88VinHuU0zKtx5kpkecoUXLYUHOOODVmWWyaVR+9bGQTxn8/w/WppNDvIwUUOEJP3v4TkcepP+FZUsZt7l4nYMynacfU1as3dMTVia48vCyQ4IyQdx+avQIPENvonh+zt2eWS7YKzLuwVTGRyf96vNmm35Zj1PYY9au6o8qyW8c0mX8iNz9GUFf8Ax0rV62BM9h0TU7LWLJ7mF7hQZURg5zg9Bg478VW17UILmR30+4aSSNvn2n2AGPpjP415d/wkd9aaNDYwTyxRZLNsYjcc/wAqzWlnuVjEBmMiEsHjJ3cgDt9P1q/ZOUTSE+Vpnp1lqsFhKZr26AaPlo2Bzja3GR+B+orYfxFpZ8HrfXweWCO48sqp+Yur5Xv7A/SvFrv7TZ3DLO028gA+ZnLD15611eg6dLrvhc2humjgF0ZWVRnDBAPX0NJx5EDbnJ2PRJGi1Hw1BqFnLJbs8SsAkh+T5eh/z2rkdV1DVrbRtPvI7+dZJYz5hDnBPmOOn0Arb022l0/Shp8c5a3UFdr4zznP8zUdxp0N3ZQWciEQxcIob3J6/Ums+ZGyg7HOeHNe1bUdetrSa+naOVmVhvI6K39RV/RNW1C6utYt77UJylraPMpLdNrKOfXgkYrR0/QLLTNQjvbaIrNGSVJbIzjH9ajl0KBPtjxO8Ut5GYpGJBypYNgZHqBQ5RFySsaml6rZLcWcEd4zzSbtqkn5gNyn/wBBP5VwHiy60iXUkstKs5RcGQ7maQsrPnsPxq3Hoep6PqNlcwo86RNyUXlQSc8H2JrJW0F54kCRSBXjkdo/Mzzgk846d6XMmYtS6mUbCY3CxTMMgZPoD9TRP5kFsojY7QxwRj1xWpr9m0GozEBoYCxMcYJb24J7AmsUNO9nteYcSfd7A556fUU0RazsyrPGzosoBMZxn29KvaPbwu01zdhjZWoDSgcGQ/woD6sRj6ZPariWp82z0+Mea80bsoGMsCdoH5q2PrUxa2hdbaJwYtKVriUgfLcS9M/QMVUeoye5zfkOx1E2o25nbaZWYL8qkAAH256ZOarDVRukijJQE8FWOM/5/rXP/a0TzhC5dSMbwcH1z/8AW5oFzG8caJAMqpxzjjHGf19q5FC2gXOjS8W4cxToUVMfvARn6f59Kns/DuhXkOJ1uN5fedhAPI9Tz61jWKRxRrAzqCwz1zzg9T9a67S3t2gU7gZcHJzj8PesalTk+EVyO38IeFolxJBfyEDAJdMD8MVfXw/4Q2ATaZdTkADdJJzgDAGQR0FSnygAS4UHoScZp/lKfQfjWX1qoF2cPqfheTWNdvLbQrHy7KEqB5j4CfKDyxPXOT+NW4/AEugyq7eKILeSRCuPKYDkYIzn3xmjxBql94UxJYXfmi9ud32Yp/sgHB+oX8663VbbxHpGhz6hcfYJIYIDJMjzPwQOgG3B546ivTp1Kk4px2Noeyt725zEvw8uNVu4bjVfEaTwpgHyoTuK5zgHoP1rd0XS9P8ADur3SkrJptygaJVyTGy8YOT3B615Ze+OtVuDiBILNc8iBcZ/Pj9K9MtrCO2iwkjvu5Lu24tWOIqzpr3uo5Tppe6tTpvtvh3HMTfQK3+NJ9t8PE/ddfoH/wAa57yCTwKTyW5+XiuP61PyMvaSOjNz4aPOWY+h8wUqP4dY83CqfQFwP1rmGix1U/hTDA5zgN+dV9al2Q/ayOnnXQNn7u6TcQer+gPr74qKXRvCk9x573Np5g5DmVA351zJgY8Hd+dMNqx/vYprFPsHtX1IfE/hy0A8211S3ukZ2Cqkqbkyc4Izz06/SuJtrHfboxlXy3nEZ5+YEnAJHpyK7drMMOc/iKZFotuk0d7KBsifzERv45ARjgdQO/4DitoYlS0ZN7u5k3FomnXckxUteNEYUwOIowuC2fV8cD0J9RWdbWMIt2a73JbEm4umHGUBwkY92O4/Qg9q3v7NnuL1mWWV3uJB5nAGRwTn8M1FqqRXFnJEFxaRgtu5+fHU59APlHsM962jVT1RV1Ypf2TYJF+/nDb+WCAg8fjjinvFpFtb+YkbSqp3Hc2Cfr6cdvassrcXNwq2wmlJI2Kg6j0xWzZ+AvEFxNHPLbG0twfne4ZU4PqGOT+VYKE5bsVig+rQQwq1taxRk9A3OP8AHGKry65MWTM0aHuUIH5YrrLrw14YsZc3OuzXT4w0cMIbPqAf/wBdRx2ukxv/AMS7w+8n9172U4H/AAFcD9KpU4rcfKyp4db7ZdKTLK5YhwiqX6duBXZT2nlMFkRA+BuXzASM+oFZBF4kBS4v0s4D/wAsbdRGppYNRskj8qHkLwSTyT6571y4iEVqhTVtzhvHd+YPEtmltt3WaiTkZAcnPT6BaNW+I+sa3oU+l3aIFm273jYgYBBxtOe4HQiuf8RTSSeI76SRlkJkIDA8Y7fpWf8AaBgDy8f8Cr16EeSnFE2GlOTXuNg/m6baSj+OFG/MCvD/ADUJ6NXs+iO58PaduhOPs8fORyNox+lceY/DFgaGSD97rTWLA/eH596N+cgBunbFNLqTgnoOmK8oBTIfUHjtS7s/3M/Wo2DEkkADtimnIxgkDnoKoLkvXnGfo1MLFW5U/WmfOBgEk/Wmh5AB8vHfJpgWYo1lYmQkRqMswHb0HuelRSyBiWKbePlUdFHp/nvn1pqE4wxwuc0u3pxnvineysBXmuVWNYQjgy/61kB+VP7ufU/y+tQzi3uIli2nZkZUjjA7VoFYtoyq++fWk+yxlfuqPxp+0egXZ//Z" clip-path="url(#avatarClip)" preserveAspectRatio="xMidYMid slice"/>
 
-  <text x="112" y="53" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Hongphuc Nguyen</text>
-  <text x="112" y="70" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">@hongphuc-git</text>
-  <text x="112" y="86" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">Joined 2025-04-01 · umilab.dev</text>
+  <text x="112" y="50" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Hongphuc Nguyen</text>
+  <text x="112" y="67" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">@hongphuc-git · UMI Lab</text>
+  <text x="112" y="83" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5">VNU-UET · Hanoi, Vietnam</text>
 
-  <text x="38" y="114" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11">ML for materials, inverse physics &amp; web tools</text>
+  <text x="38" y="112" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.8">Research Assistant · Ultrasonics, NDE &amp; PINNs</text>
 
-  <line x1="38" y1="126" x2="354" y2="126" stroke="#21262d" stroke-width="1"/>
-  <text x="86" y="146" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">1</text>
-  <text x="86" y="160" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">FOLLOWERS</text>
+  <line x1="38" y1="125" x2="354" y2="125" stroke="#21262d" stroke-width="1"/>
+  <text x="86" y="145" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">1</text>
+  <text x="86" y="159" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">FOLLOWERS</text>
 
-  <text x="196" y="146" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">1</text>
-  <text x="196" y="160" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">FOLLOWING</text>
+  <text x="196" y="145" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">1</text>
+  <text x="196" y="159" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">FOLLOWING</text>
 
-  <text x="306" y="146" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">15</text>
-  <text x="306" y="160" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">REPOS</text>
+  <text x="306" y="145" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700">15</text>
+  <text x="306" y="159" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.6">REPOS</text>
 
   <!-- Row 1 Right: Open source dashboard -->
   <rect x="388" y="20" width="432" height="152" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
   <text x="408" y="45" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700">Open source dashboard</text>
 
-  <!-- KPI Top Row (bright blue) -->
-  <text x="408" y="88" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="800">242</text>
+  <text x="408" y="88" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="800">244</text>
   <text x="408" y="103" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">CONTRIBUTIONS</text>
 
-  <text x="556" y="88" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="800">158</text>
+  <text x="556" y="88" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="800">160</text>
   <text x="556" y="103" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">COMMITS</text>
 
   <text x="698" y="88" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="800">31</text>
   <text x="698" y="103" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">PULL REQUESTS</text>
 
-  <!-- KPI Second Row (white) -->
   <text x="408" y="140" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">13</text>
   <text x="408" y="155" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">PUBLIC STARS</text>
 
   <text x="556" y="140" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">15</text>
   <text x="556" y="155" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">REPOSITORIES</text>
 
-  <text x="698" y="140" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">8</text>
-  <text x="698" y="155" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">LANGUAGES</text>
+  <text x="698" y="140" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18" font-weight="700">5</text>
+  <text x="698" y="155" fill="#8b949e" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="0.7">PUBLICATIONS</text>
 
   <!-- Row 2 Left: Top languages -->
   <rect x="20" y="186" width="352" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
@@ -91,62 +88,62 @@
 
   <!-- Row 2 Right: Achievements & Highlights -->
   <rect x="388" y="186" width="432" height="154" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
-  <text x="404" y="210" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700">Achievements &amp; Highlights</text>
+  <text x="404" y="210" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="700">Research &amp; Achievements</text>
   
     <g transform="translate(404, 220)">
       <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
       <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#58a6ff"/>
       <circle cx="37.5" cy="30" r="14" fill="#58a6ff" fill-opacity="0.14" stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1"/>
       <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 7L12 17.7 5.8 21l1.2-7-5-4.8 7.1-1z"/>
+        <path d="M6 2h9l5 5v15a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1v5h5M8 13h8M8 17h6"/>
       </g>
-      <text x="37.5" y="59" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">ACHIEVEMENT</text>
-      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">Pull Shark</text>
-      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">31 PRs</text>
+      <text x="37.5" y="59" text-anchor="middle" fill="#58a6ff" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">RESEARCH</text>
+      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">5 Papers</text>
+      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">2024–2026</text>
     </g>
     <g transform="translate(485, 220)">
-      <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-      <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#3fb950"/>
-      <circle cx="37.5" cy="30" r="14" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.45" stroke-width="1"/>
-      <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 7L12 17.7 5.8 21l1.2-7-5-4.8 7.1-1z"/>
-      </g>
-      <text x="37.5" y="59" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">ACHIEVEMENT</text>
-      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">Pair Extra.</text>
-      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">Co-authored</text>
-    </g>
-    <g transform="translate(566, 220)">
-      <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-      <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#a371f7"/>
-      <circle cx="37.5" cy="30" r="14" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45" stroke-width="1"/>
-      <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#a371f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 3l8 4v6c0 5-3.5 8.2-8 9-4.5-.8-8-4-8-9V7l8-4z"/>
-      </g>
-      <text x="37.5" y="59" text-anchor="middle" fill="#a371f7" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">HIGHLIGHT</text>
-      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">GitHub Pro</text>
-      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">Dev Program</text>
-    </g>
-    <g transform="translate(647, 220)">
       <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
       <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#d29922"/>
       <circle cx="37.5" cy="30" r="14" fill="#d29922" fill-opacity="0.14" stroke="#d29922" stroke-opacity="0.45" stroke-width="1"/>
       <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#d29922" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 5h2v2h-2V7zm0 4h2v6h-2v-6z"/>
+        <path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 7L12 17.7 5.8 21l1.2-7-5-4.8 7.1-1z"/>
       </g>
-      <text x="37.5" y="59" text-anchor="middle" fill="#d29922" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">RESEARCH</text>
-      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">ORCID ID</text>
-      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">Verified</text>
+      <text x="37.5" y="59" text-anchor="middle" fill="#d29922" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">AWARDS</text>
+      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">VNU-UET</text>
+      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">1st &amp; 2nd</text>
+    </g>
+    <g transform="translate(566, 220)">
+      <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#3fb950"/>
+      <circle cx="37.5" cy="30" r="14" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.45" stroke-width="1"/>
+      <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 3v6l-5 9a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3l-5-9V3M8 3h8"/>
+      </g>
+      <text x="37.5" y="59" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">LAB</text>
+      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">UMI Lab</text>
+      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">Since 2023</text>
+    </g>
+    <g transform="translate(647, 220)">
+      <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+      <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#a371f7"/>
+      <circle cx="37.5" cy="30" r="14" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.45" stroke-width="1"/>
+      <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#a371f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 3v12M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 9a9 9 0 0 1-9 9"/>
+      </g>
+      <text x="37.5" y="59" text-anchor="middle" fill="#a371f7" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">GITHUB</text>
+      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">Pull Shark</text>
+      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">31 PRs</text>
     </g>
     <g transform="translate(728, 220)">
       <rect x="0" y="0" width="75" height="106" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
       <rect x="1" y="1" width="73" height="3" rx="1.5" fill="#f778ba"/>
       <circle cx="37.5" cy="30" r="14" fill="#f778ba" fill-opacity="0.14" stroke="#f778ba" stroke-opacity="0.45" stroke-width="1"/>
       <g transform="translate(28.5, 21) scale(0.75)" fill="none" stroke="#f778ba" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1 5h2v2h-2V7zm0 4h2v6h-2v-6z"/>
       </g>
-      <text x="37.5" y="59" text-anchor="middle" fill="#f778ba" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">POLYGLOT</text>
-      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">8 Langs</text>
-      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">AI + Web</text>
+      <text x="37.5" y="59" text-anchor="middle" fill="#f778ba" font-family="ui-monospace, monospace" font-size="7.2" font-weight="700" letter-spacing="0.5">ACADEMIC</text>
+      <text x="37.5" y="75" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.2" font-weight="700">ORCID · GS</text>
+      <text x="37.5" y="90" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="8.8">Verified</text>
     </g>
 
   <!-- Row 3 Full Width: Popular repositories -->
@@ -157,7 +154,7 @@
       <rect x="0" y="0" width="149" height="62" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
       <rect x="0" y="10" width="2.5" height="42" rx="1.2" fill="#3572a5"/>
       <text x="11" y="19" fill="#58a6ff" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="700">AI_apply_for_SMA...</text>
-      <text x="11" y="34" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="9.5">SMA regression &amp; DL</text>
+      <text x="11" y="34" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="9.5">SMA ResNet &amp; DL CLI</text>
       <circle cx="15" cy="50" r="3" fill="#3572a5"/>
       <text x="23" y="53" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="9">Python</text>
       <text x="139" y="53" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="9.5">★ 2</text>
