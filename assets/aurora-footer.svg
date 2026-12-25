@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 82" width="850" height="82" role="img" aria-label="Aurora Neon Footer">
+  <defs>
+    <linearGradient id="fGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#130E29"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect x="0" y="0" width="850" height="82" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="850" height="82" fill="url(#fBg)"/>
+    <path d="M0 52 C 160 18, 320 76, 490 42 C 640 12, 750 58, 850 34 L 850 82 L 0 82 Z" fill="url(#fGrad)" fill-opacity="0.22"/>
+    <path d="M0 64 C 210 38, 390 82, 610 50 C 720 34, 795 56, 850 48 L 850 82 L 0 82 Z" fill="url(#fGrad)" fill-opacity="0.35"/>
+    <text x="425" y="45" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.4">Open Research · Reproducible Code · Practical Engineering</text>
+  </g>
+  <rect x="1" y="1" width="848" height="80" rx="14" fill="none" stroke="url(#fGrad)" stroke-width="1.2" stroke-opacity="0.55"/>
+</svg>

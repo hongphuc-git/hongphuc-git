@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 235" width="850" height="235" role="img" aria-label="Phúc Nguyễn Hữu Hồng — Aurora Neon Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060914"/>
+      <stop offset="50%" stop-color="#0C1326"/>
+      <stop offset="100%" stop-color="#110E28"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="38%" stop-color="#38BDF8"/>
+      <stop offset="72%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#C084FC"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2DD4BF" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="80%" stop-color="#A855F7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aurora2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#2DD4BF" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="846" height="231" rx="18"/>
+    </clipPath>
+    <style>
+      .waveA { animation: driftA 9s ease-in-out infinite alternate; }
+      .waveB { animation: driftB 11s ease-in-out infinite alternate; }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .star { animation: twinkle 3.6s ease-in-out infinite alternate; }
+      @keyframes driftA { from { transform: translateX(-22px) translateY(0px); } to { transform: translateX(22px) translateY(-6px); } }
+      @keyframes driftB { from { transform: translateX(20px) translateY(4px); } to { transform: translateX(-20px) translateY(-5px); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes twinkle { from { opacity: 0.25; } to { opacity: 0.9; } }
+      @media (prefers-reduced-motion: reduce) { .waveA, .waveB, .pulse, .star { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="850" height="235" fill="url(#bg)"/>
+
+    <g stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 48 H850 M0 96 H850 M0 144 H850 M0 192 H850"/>
+      <path d="M85 0 V235 M170 0 V235 M255 0 V235 M340 0 V235 M425 0 V235 M510 0 V235 M595 0 V235 M680 0 V235 M765 0 V235"/>
+    </g>
+
+    <g filter="url(#glow)">
+      <path class="waveA" d="M-40 58 C 120 8, 280 112, 460 52 C 620 -2, 740 82, 890 36 L 890 95 C 720 132, 580 56, 430 105 C 250 164, 110 72, -40 118 Z" fill="url(#aurora1)"/>
+      <path class="waveB" d="M-40 185 C 150 138, 300 220, 490 168 C 660 122, 760 198, 890 156 L 890 245 L -40 245 Z" fill="url(#aurora2)"/>
+    </g>
+
+    <circle class="star" cx="92" cy="42" r="2" fill="#5EEAD4"/>
+    <circle class="star" cx="764" cy="48" r="2.2" fill="#F472B6"/>
+    <circle class="star" cx="712" cy="186" r="1.8" fill="#38BDF8"/>
+    <circle class="star" cx="145" cy="188" r="1.8" fill="#C084FC"/>
+    <circle class="star" cx="630" cy="34" r="1.5" fill="#A855F7"/>
+
+    <g transform="translate(232, 34)">
+      <rect x="0" y="0" width="386" height="28" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="url(#borderGrad)" stroke-width="1"/>
+      <circle class="pulse" cx="18" cy="14" r="4" fill="#2DD4BF" filter="url(#softGlow)"/>
+      <text x="200" y="18.5" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.4">AI  ·  SCIENTIFIC ML  ·  WEB &amp; AUDIO TOOLS</text>
+    </g>
+
+    <text x="425" y="114" text-anchor="middle" fill="url(#titleGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6">Phúc Nguyễn Hữu Hồng</text>
+
+    <text x="425" y="148" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15.5" font-weight="500">Machine Learning, Physics-Informed AI, Bioinformatics &amp; Modern Web Apps</text>
+
+    <g transform="translate(205, 174)">
+      <rect x="0" y="0" width="440" height="32" rx="16" fill="#0B1222" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+      <text x="220" y="20.5" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">@hongphuc-git  •  Python · PyTorch · Vue 3 · TypeScript</text>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="847" height="232" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="2" stroke-opacity="0.78"/>
+</svg>
