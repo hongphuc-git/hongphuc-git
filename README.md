@@ -15,7 +15,7 @@
 
 🔬 ORCID: **[0009-0000-5029-0809](https://orcid.org/0009-0000-5029-0809)**
 
-📫 Reach out via **[23020636@vnu.edu.vn](mailto:23020636@vnu.edu.vn)**
+📫 Reach out via **[hongphucnguyen.edu@gmail.com](mailto:hongphucnguyen.edu@gmail.com)**
 
 ---
 
