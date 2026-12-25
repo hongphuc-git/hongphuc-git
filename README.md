@@ -1,4 +1,4 @@
-[<img src="./assets/dashboard.svg" alt="Hongphuc Nguyen — Research & Open Source Dashboard" width="100%" />](https://umilab.dev/profile/hongphuc-nguyen)
+[<img src="./assets/dashboard.svg?v=2" alt="Hongphuc Nguyen — Research & Open Source Dashboard" width="100%" />](https://umilab.dev/profile/hongphuc-nguyen)
 
 ![visitors](https://komarev.com/ghpvc/?username=hongphuc-git&label=Profile%20views&color=0e75b6&style=flat)
 
